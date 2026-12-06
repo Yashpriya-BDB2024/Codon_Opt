@@ -1,1 +1,1 @@
-nil
+The idea of checking the similarity between them is to check are we getting different optimized variants in v2 compared to what we got in v1 to make a call that v2 is working different or after adding more parameters also we are ending up with similar variants then v2 will not be very good. might not be exactly similar but similar to certain point and if there are unique to assess them based on their properties.
