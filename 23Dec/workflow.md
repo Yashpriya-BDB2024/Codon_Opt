@@ -1,0 +1,9 @@
+Add more features like delete past runs, etc. Give it a professional look, can make it more better
+Ranking all variants is wrong I think so because critic-topsis method doesn't need weights file rather it computes weights from the data as given in script.
+Plots should also be there in output.
+No redundant files should be there in output like scores_all.csv (scores_all.xlsx is fine), similarly for selected_variants
+There should be Resume option if in case user mistakenly clicks on Stop button.
+Rather than having sentences in app, we can make more user or colleagues friendly in terms of tabs, interface, etc.
+Check for all the possible test cases, all the bug fixes, any missing thing etc., any improvements, etc. etc. since it will be used by company.
+I think we should upload codon.csv, tgcn.csv for CHO, human, E.coli; rest user can upload, or rely on user only?
+Ranking should happen first on whole data I mean on scores output.
