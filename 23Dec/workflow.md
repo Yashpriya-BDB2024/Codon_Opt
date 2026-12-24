@@ -6,4 +6,6 @@ There should be Resume option if in case user mistakenly clicks on Stop button.
 Rather than having sentences in app, we can make more user or colleagues friendly in terms of tabs, interface, etc.
 Check for all the possible test cases, all the bug fixes, any missing thing etc., any improvements, etc. etc. since it will be used by company.
 I think we should upload codon.csv, tgcn.csv for CHO, human, E.coli; rest user can upload, or rely on user only?
-Ranking should happen first on whole data I mean on scores output.
+Ranking should happen first on whole data I mean on scores output to pick top 1/Rank 1. 
+After ranking, selection will happen based on cohorts/criterias (Best_CAI & others) & then these will be ranked.
+Since, weights are same for both MFE & dG_40nt metrics, so keep only MFE mertric in weights & plots
