@@ -9,3 +9,11 @@ I think we should upload codon.csv, tgcn.csv for CHO, human, E.coli; rest user c
 Ranking should happen first on whole data I mean on scores output to pick top 1/Rank 1. 
 After ranking, selection will happen based on cohorts/criterias (Best_CAI & others) & then these will be ranked.
 Since, weights are same for both MFE & dG_40nt metrics, so keep only MFE mertric in weights & plots
+
+
+
+
+(base) [yashba@spsygngs00004 DNA_Chisel]$ file codon_pipeline_updated.zip
+codon_pipeline_updated.zip: HTML document, ASCII text, with very long lines
+(base) [yashba@spsygngs00004 DNA_Chisel]$ dir "C:\Users\YASHBA\Downloads\codon_pipeline_updated.zip"
+dir: cannot access C\:\\Users\\YASHBA\\Downloads\\codon_pipeline_updated.zip: No such file or directory
